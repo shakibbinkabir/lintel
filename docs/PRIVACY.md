@@ -70,10 +70,11 @@ These are never written to disk and are gone when the app quits:
    - **Reset…** removes the startup entry, the saved keys of chat and integrations, everything the features keep (the `features` folder, downloaded models included), dropped files, and the agent hooks with the relay. Your settings stay.
    - **Uninstall…** removes the same and your settings folder, then opens Windows' Apps settings so that you can remove the program.
    - Neither removes the weekly recap (clear it in Settings › General), the log, the web view's data, the `.bak` backups of agent settings, the calendar links and the ElevenLabs key (remove those in Calendar and Voice settings), or hooks in WSL and on SSH hosts (remove those in Settings › Agents).
-3. **The Windows uninstaller** (Settings › Apps › Installed apps › Lintel › Uninstall, or `winget uninstall ShakibBinKabir.Lintel`):
+3. **The Windows uninstaller** (Settings › Apps › Installed apps › Lintel › Uninstall):
    - Always removes the program, the startup entry, Lintel's entries in the settings of agents on Windows (with a dated backup of each file), the Explorer entries, the identity package and the relay.
    - With **"Delete the application data"** ticked, it also removes `%APPDATA%\lintel`, `%LOCALAPPDATA%\lintel` (all feature data, the recap, the log, dropped files and models), `%LOCALAPPDATA%\dev.lintel.app`, and the saved keys of chat and integrations. In 2.0.0 four kinds of saved credentials stay behind: the Anthropic gateway token, the Linear key, calendar links and the ElevenLabs key. Remove them as in step 4.
    - An update or a reinstall keeps everything.
+   - `winget uninstall ShakibBinKabir.Lintel` runs the uninstaller silently, so the box is not ticked and your data stays. Remove it as in steps 4 to 8.
 
 ### Deleting everything
 
