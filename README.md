@@ -127,7 +127,7 @@ Every feature has a switch on the Features page, and a page of its own for its o
 2. Run it. It installs for your user only and does not ask for administrator rights.
 3. The installer is not code-signed, so Windows SmartScreen will warn. Choose "More info", then "Run anyway", if you trust the file you downloaded.
 
-Coming to winget: the package has been submitted and is waiting for Microsoft's moderators. Until it is accepted, use the installer above.
+Or with winget: `winget install Lintel`. A new version can reach winget a little later than the releases page.
 
 To remove Lintel, use Settings, Apps in Windows. The uninstaller takes Lintel's entries out of your agents' settings and leaves your own data unless you tick the box to delete it.
 

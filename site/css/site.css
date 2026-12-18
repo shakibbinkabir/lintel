@@ -279,6 +279,7 @@ td.keys { white-space: nowrap; }
 .get-in { padding: clamp(26px, 4vw, 40px); border-radius: var(--panel); background: var(--raised); box-shadow: var(--shadow); }
 .get-in h2 { font-size: clamp(1.75rem, 3.4vw, 2.25rem); }
 .get-in .btn { margin-top: 24px; }
+.get-in pre { margin: 12px 0; white-space: pre-wrap; }
 .facts { margin-top: 28px; padding-top: 22px; border-top: 1px solid var(--line); display: grid; grid-template-columns: repeat(3, auto); justify-content: space-between; gap: 16px; }
 .facts dt { font-size: 0.8125rem; color: var(--ink-2); }
 .facts dd { font-size: 1.1875rem; font-weight: 600; letter-spacing: -0.025em; font-variant-numeric: tabular-nums; }
@@ -340,7 +341,7 @@ td.keys { white-space: nowrap; }
   .split, .fgroup { grid-template-columns: 1fr; }
   .toc { position: static; grid-template-columns: 1fr 1fr; gap: 0 20px; padding-bottom: 28px; margin-bottom: 8px; border-bottom: 1px solid var(--line); }
   .fgroup > h2 { margin-bottom: 14px; }
-  .get { grid-template-columns: 1fr; }
+  .get { grid-template-columns: minmax(0, 1fr); }
   .index { grid-template-columns: 1fr 1fr; }
 }
 @media (max-width: 620px) {

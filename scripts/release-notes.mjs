@@ -36,7 +36,7 @@ console.log(`Lintel is a notch toolkit for Windows: an island that stays hidden 
 
 ## Install
 
-1. Download \`${file}\` below, or run \`winget install ShakibBinKabir.Lintel\` once this version has reached winget.
+1. Download \`${file}\` below, or run \`winget install Lintel\` once this version has reached winget.
 2. Run it. It installs for your account only and does not ask for administrator rights.
 3. The installer is not code-signed, so Windows SmartScreen shows a warning. Choose "More info", then "Run anyway", if you trust this download.
 
